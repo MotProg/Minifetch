@@ -16,7 +16,7 @@ To compile `minifetch` manually, make sure you have `g++` (with C++17 support) a
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/MotProg/Minifetch.git
    cd minifetch
    ```
 
